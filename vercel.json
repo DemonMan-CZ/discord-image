@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/image.png",
+      "destination": "/api/main"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/api/main"
+    }
+  ]
+}
